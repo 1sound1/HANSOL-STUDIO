@@ -1,19 +1,20 @@
 {
-  "updated_at": "2026-12-02 17:42",
+  "updated_at": "2026-12-03 07:55",
   "hero": {
     "eyebrow": "Workspace",
-    "title_html": "12월 2일, 챙길 <mark>5개 파트</mark>가<br>준비돼 있어요",
+    "title_html": "12월 3일, 챙길 <mark>5개 파트</mark>가<br>준비돼 있어요",
     "lead": "지도 위 핀을 누르면 그 자리의 파트가 바로 열려요.",
     "pills": [
       { "dot": "green", "text": "가동 5파트" },
-      { "dot": "coral", "text": "12/2 오후 블로그 댓글 진행중" },
+      { "dot": "coral", "text": "12/3 발표 4건+ 대기" },
       { "dot": "gold", "text": "누적 체험단 2,777건" }
     ]
   },
   "office": {
     "rows": [
-      { "when": "12/2", "sub": "16:00", "title": "블로그 답방 댓글 5건", "desc": "이웃 새 글에 답방 댓글 달기", "tag": "16:00", "tab": "blog", "focus": "blog-drafts", "accent": true },
-      { "when": "12/3", "sub": "목", "title": "발표 4건+", "desc": "카멜마운트 모니터암 · 봉화곱창 · 오라스튜디오 안경 · 소리가 · 메노킨 · 네이버 3건", "tag": "4건+", "tab": "experience", "focus": "exp-pending" },
+      { "when": "12/3", "sub": "목", "title": "오늘 · 10:00 체험단 · 출석", "desc": "11:00·16:00 블로그 댓글 10건", "tag": "오늘", "tab": "memo", "focus": "memo-routines", "accent": true },
+      { "when": "12/3", "sub": "목", "title": "발표 4건+", "desc": "카멜마운트 모니터암 · 봉화곱창 · 오라스튜디오 안경 · 소리가 · 메노킨 · 네이버 3건", "tag": "4건+", "tab": "experience", "focus": "exp-pending", "accent": true },
+      { "when": "12/3", "sub": "목", "title": "블로그 12/3용 임시저장 완료", "desc": "오늘부터 해외직구 어린이제품도 안전조사! (발행 대기)", "tag": "발행", "tab": "blog", "focus": "blog-drafts" },
       { "when": "12/4", "sub": "금", "title": "브리츠 2건 발표", "desc": "NOVA707 이어폰(화이트) · POP1 헤드폰(블랙)", "tag": "2건", "tab": "experience", "focus": "exp-pending" },
       { "when": "12/8", "sub": "16:00", "title": "쿠팡체험단 오픈", "desc": "16:00 · 16:30 두 번 열려요 · 알림 등록 완료", "tag": "16:00·16:30", "tab": "experience", "focus": "exp-pending" },
       { "when": "12/8", "sub": "발표", "title": "잠디 목베개 · 카카오 발표", "desc": "잠디 당첨 시 12/9~20 등록 · 카카오 60건 순차 발표", "tag": "", "tab": "experience", "focus": "exp-pending" },
@@ -27,24 +28,16 @@
       { "k": "레뷰 신청중", "v": "142", "unit": "건", "s": "발표 대기", "cls": "" },
       { "k": "레뷰 선정", "v": "0", "unit": "건", "s": "미선정 183건", "cls": "" }
     ],
-    "note": "12/2 카카오 60건 + 레뷰 23건(오전 22 + 세이린 식기세척세제 1) 모두 접수 완료! 네이버 무료체험은 74건 유지(신규 0·발표 대기 4건).",
+    "note": "12/2 카카오 60건 + 레뷰 23건(오전 22 + 세이린 식기세척세제 1) 모두 접수 완료! 네이버 무료체험은 74건 유지(신규 0·발표 대기 4건). 오늘 10:00 루틴에서 신규 신청이 돌아가요.",
     "timeline_title": "발표 대기 타임라인",
-    "timeline_hint": "12/2 → 12/24",
+    "timeline_hint": "12/3 → 12/24",
     "timeline": [
-      {
-        "date": "12/2",
-        "sub": "16:00",
-        "title": "블로그 답방 댓글 5건",
-        "desc": "이웃 새 글에 답방 댓글 달기",
-        "chips": [
-          { "text": "16:00" }
-        ]
-      },
       {
         "date": "12/3",
         "sub": "목",
         "title": "발표 4건+",
         "desc": "레뷰·네이버 발표가 같은 날 몰려 있어요.",
+        "accent": true,
         "chips": [
           { "text": "카멜마운트 모니터암", "cls": "pink" },
           { "text": "봉화곱창 2인 식사권" },
@@ -97,7 +90,7 @@
       }
     ],
     "holds_title": "보류 · 검토중 후보",
-    "holds_hint": "12/2 기준",
+    "holds_hint": "12/3 기준",
     "holds": [],
     "holds_empty": "지금은 보류 중인 후보가 없어요."
   },
@@ -109,17 +102,17 @@
       { "k": "자동 운영", "v": "2", "unit": "회", "s": "11:00 · 16:00", "cls": "green" }
     ],
     "drafts_title": "임시저장함 8건",
-    "drafts_hint": "12/3용 원고 포함",
+    "drafts_hint": "12/3용 원고 발행 대기",
     "drafts": [
-      { "when": "12/3", "title": "오늘부터 해외직구 어린이제품도 안전조사! 12월 3일 달라지는 4가지", "desc": "12/3 발행 예정 원고", "tag": "12/3용", "tagcls": "pink" },
+      { "when": "12/3", "title": "오늘부터 해외직구 어린이제품도 안전조사! 12월 3일 달라지는 4가지", "desc": "오늘 발행 대기 · 검수 후 바로 발행", "tag": "발행 대기", "tagcls": "pink" },
       { "when": "6편", "title": "11/30 밤 완수분", "desc": "글·이미지 1:1 대조 검수만 남았어요", "tag": "검수", "tagcls": "green" },
       { "when": "1편", "title": "글감 정리 중", "desc": "제목·썸네일 확정 후 임시저장 예정", "tag": "작성", "tagcls": "gold" }
     ],
     "routines_title": "매일 자동 운영",
     "routines_hint": "하루 10건 댓글",
     "routines": [
-      { "clock": "11:00", "title": "오전 답방 댓글 5건", "desc": "이웃 새 글에 정성 댓글" },
-      { "clock": "16:00", "title": "블로그 답방 댓글 5건", "desc": "이웃 새 글에 답방 댓글 달기" }
+      { "clock": "11:00", "title": "오전 답방 댓글 5건", "desc": "오늘 11:00 예정 · 이웃 새 글 5건" },
+      { "clock": "16:00", "title": "블로그 답방 댓글 5건", "desc": "오늘 16:00 예정 · 12/2 완료 후 재개" }
     ],
     "principles_title": "작성 원칙 4가지",
     "principles": [
@@ -130,7 +123,7 @@
     ]
   },
   "rewards": {
-    "naver": { "label": "Naver pay", "amount": "26,589", "unit": "원", "note": "12/2 +25원 적립", "bar": 84, "caption": "이번 달 적립 흐름 · 10:00 자동 적립", "tag": "자동 적립 중" },
+    "naver": { "label": "Naver pay", "amount": "26,589", "unit": "원", "note": "12/2 +25원 적립 · 오늘 10:00 추가 적립", "bar": 84, "caption": "이번 달 적립 흐름 · 10:00 자동 적립", "tag": "자동 적립 중" },
     "minis": [
       {
         "k": "지마켓 스마일캐시",
@@ -151,9 +144,9 @@
     ],
     "nov_note": "출석은 목표의 3.8배, 신청은 28배까지 채웠어요. 11월 기록으로 남겨둘게요.",
     "streak_title": "출석 스트릭",
-    "streak_hint": "12/1 기준",
-    "streak_dots": 28,
-    "streak_caption": "28일 연속 · 10:00 루틴에서 자동 출석",
+    "streak_hint": "12/2 기준",
+    "streak_dots": 29,
+    "streak_caption": "29일 연속 · 10:00 루틴에서 자동 출석",
     "routine_note": "매일 10:00 자동 출석·적립 루틴",
     "routine_desc": "체험단 신청 → 출석체크 → 네이버페이 적립 순서로 돌아가요."
   },
@@ -170,7 +163,6 @@
     "special_title": "다가오는 특별 일정",
     "special_hint": "놓치면 아쉬운 것만",
     "special": [
-      { "when": "12/2", "sub": "16:00", "title": "블로그 답방 댓글 5건", "desc": "이웃 새 글에 답방 댓글", "tag": "댓글", "tagcls": "pink" },
       { "when": "12/3", "sub": "목", "title": "발표 4건+", "desc": "카멜마운트 · 봉화곱창 · 오라스튜디오 · 소리가 · 메노킨 · 네이버 3건", "tag": "발표", "tagcls": "pink" },
       { "when": "12/8", "sub": "16:00", "title": "쿠팡체험단 오픈", "desc": "16:00 · 16:30 두 번 열려요", "tag": "오픈", "tagcls": "gold" },
       { "when": "12/24", "sub": "15:00", "title": "구정베스트5 발표", "desc": "울산 남구 · 당첨자 발표 확인 알림 등록됨", "tag": "확인", "tagcls": "gold" }
@@ -187,7 +179,7 @@
     ],
     "todo_title": "체크리스트",
     "todos": [
-      { "id": "blog122", "title": "12/2 16:00 블로그 답방 댓글 5건", "sub": "이웃 새 글에 답방" },
+      { "id": "blog123", "title": "세상의 소리 12/3 원고 발행 확인", "sub": "임시저장 완료 · 오늘 발행" },
       { "id": "exp123", "title": "12/3 발표 4건+ 확인", "sub": "카멜마운트 · 봉화곱창 · 오라스튜디오 · 소리가 · 메노킨 · 네이버 3건" },
       { "id": "britz124", "title": "12/4 브리츠 2종 발표 확인", "sub": "NOVA707 · POP1" },
       { "id": "coupang128", "title": "12/8 16:00 쿠팡체험단 1차 오픈", "sub": "오픈 알림 등록됨" },
