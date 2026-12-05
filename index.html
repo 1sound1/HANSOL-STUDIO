@@ -431,6 +431,81 @@
   .mini-card .mv{font-size:15px; font-weight:800; letter-spacing:-0.04em; margin-top:4px; font-variant-numeric:tabular-nums}
   .mini-card .ms{font-size:9.5px; color:#B4A591; font-weight:700; margin-top:3px}
 
+  /* ── 설문 패널 11곳 (누르면 펼쳐지는 카드) ── */
+  .panel-card{
+    background:linear-gradient(158deg,#FFFDF8 0%,#FDF6EC 100%);
+    border:1px solid var(--line); border-radius:18px;
+    box-shadow:var(--shadow-s); margin-bottom:14px; overflow:hidden;
+    transition:border-color .24s ease, box-shadow .24s ease;
+  }
+  .panel-card.open{
+    border-color:rgba(222,126,153,.30);
+    box-shadow:0 18px 34px -22px rgba(196,92,120,.55), 0 2px 8px rgba(88,62,34,.05);
+  }
+  .panel-head{
+    display:flex; align-items:center; justify-content:space-between; gap:12px; width:100%;
+    min-height:66px; padding:14px 15px; margin:0;
+    background:none; border:0; border-radius:18px; font-family:inherit; text-align:left;
+    cursor:pointer; touch-action:manipulation; -webkit-appearance:none; appearance:none;
+  }
+  .panel-head:active{background:rgba(222,126,153,.07)}
+  .panel-head:focus-visible{outline:2px solid rgba(222,126,153,.55); outline-offset:-3px}
+  .panel-head .ph-l{min-width:0; display:block}
+  .panel-head .mk{display:block; font-size:10.5px; font-weight:700; color:var(--muted); letter-spacing:0}
+  .panel-head .mv{
+    display:block; font-size:19px; font-weight:800; letter-spacing:-0.045em; line-height:1.2;
+    margin-top:3px; font-variant-numeric:tabular-nums; color:#4A3B2A;
+  }
+  .panel-head .mv em{font-style:normal; font-size:11px; font-weight:800; color:#8B7455; margin-left:2px; letter-spacing:0}
+  .panel-head .ph-r{flex:0 0 auto; display:flex; flex-direction:column; align-items:flex-end; gap:8px}
+  .panel-head .ph-sub{font-size:9.5px; font-weight:700; color:#B4A591; letter-spacing:0; white-space:nowrap}
+  .panel-cta{
+    display:inline-flex; align-items:center; gap:6px;
+    font-size:10.5px; font-weight:800; color:#C0647F; letter-spacing:-0.01em;
+    background:var(--pink-soft); border:1px solid rgba(222,126,153,.26);
+    border-radius:99px; padding:6px 11px; white-space:nowrap;
+    transition:background .2s ease;
+  }
+  .panel-head .chev{
+    display:block; width:6px; height:6px; margin-top:-2px;
+    border-right:1.7px solid #C0647F; border-bottom:1.7px solid #C0647F;
+    transform:rotate(45deg); transition:transform .3s cubic-bezier(.3,1.2,.5,1);
+  }
+  .panel-card.open .panel-cta{background:#FBE2EA}
+  .panel-card.open .panel-head .chev{transform:rotate(225deg); margin-top:2px}
+  .panel-body{max-height:0; opacity:0; overflow:hidden; transition:max-height .36s cubic-bezier(.25,.9,.3,1), opacity .22s ease}
+  .panel-card.open .panel-body{opacity:1}
+  .panel-inner{padding:0 15px 14px}
+  .p-cap{
+    font-size:9px; font-weight:800; color:#B4A591; letter-spacing:.06em;
+    padding:12px 0 3px; border-top:1px solid var(--line-2);
+  }
+  .p-row{display:flex; align-items:center; gap:8px; padding:8px 0; min-height:34px}
+  .p-row + .p-row{border-top:1px solid var(--line-2)}
+  .p-idx{
+    flex:0 0 15px; text-align:right; font-size:8.5px; font-weight:800; color:#CDBCA4;
+    font-variant-numeric:tabular-nums; letter-spacing:0; line-height:1; transform:translateY(-1px);
+  }
+  .p-name{flex:1; min-width:0; display:block}
+  .p-name b{display:block; font-size:11.5px; font-weight:700; color:#4A4038; letter-spacing:-0.02em; line-height:1.3}
+  .p-name small{display:block; font-size:9px; font-weight:600; color:#B4A591; margin-top:2px; line-height:1.35}
+  .p-amt{
+    flex:0 0 auto; font-size:13px; font-weight:800; color:#54483D; letter-spacing:-0.04em;
+    font-variant-numeric:tabular-nums; line-height:1.2;
+  }
+  .p-amt em{font-style:normal; font-size:9px; font-weight:800; color:#A1927F; margin-left:2px; letter-spacing:0}
+  .p-row.zero .p-name b{color:#9C8E7C; font-weight:600}
+  .p-row.zero .p-amt{color:#C2B4A0}
+  .p-total{
+    display:flex; align-items:center; justify-content:space-between; gap:10px; margin-top:11px;
+    padding:10px 12px; border-radius:13px;
+    background:linear-gradient(140deg,#FFF8FA,#FCEBF0); border:1px solid rgba(222,126,153,.20);
+  }
+  .p-total span{font-size:10px; font-weight:800; color:#C0647F; letter-spacing:0}
+  .p-total b{font-size:14.5px; font-weight:800; letter-spacing:-0.04em; color:#7A4E5C; font-variant-numeric:tabular-nums}
+  .p-total b em{font-style:normal; font-size:10px; color:#B3808F; margin-left:2px; letter-spacing:0}
+  .p-note{font-size:9px; color:#A99883; font-weight:600; line-height:1.55; margin-top:8px; letter-spacing:0}
+
   .time-row{
     display:flex; align-items:center; gap:12px; padding:10px 2px;
   }
@@ -1153,6 +1228,8 @@
       '<div class="bar gold" style="margin-top:14px"><i style="width:' + bar + '%"></i></div>' +
       '<div style="font-size:10px; color:#A08A6B; font-weight:700; margin-top:7px">' + esc(n.caption) + '</div></div>';
 
+    out += surveyPanel(r.survey);
+
     out += '<div class="split" style="grid-template-columns:1fr">' + r.minis.map(function (m) {
       var right = (m.right || []).map(function (line, i) {
         return '<div class="ms" style="' + (i === 0 ? "margin:0;" : "color:#66855F") + '">' + esc(line) + '</div>';
@@ -1186,6 +1263,66 @@
       '<div style="font-size:10.5px; color:#748C6F; font-weight:600; margin-top:2px">' + esc(r.routine_desc) + '</div>' +
       '</div></div></div>';
     return out;
+  }
+
+  function surveyPanel(sv) {
+    if (!sv || !(sv.items || []).length) { return ""; }
+    var cap = sv.caption || "포인트 보기";
+    var rows = sv.items.map(function (it, i) {
+      return '<div class="p-row' + (it.zero ? " zero" : "") + '">' +
+        '<span class="p-idx">' + (i + 1) + '</span>' +
+        '<span class="p-name"><b>' + esc(it.name) + '</b>' +
+          (it.memo ? '<small>' + esc(it.memo) + '</small>' : '') + '</span>' +
+        '<span class="p-amt">' + esc(it.amount) + '<em>' + esc(it.unit || "P") + '</em></span></div>';
+    }).join("");
+    return '<div class="panel-card" id="reward-panels">' +
+      '<button class="panel-head" type="button" id="panel-head" aria-expanded="false" aria-controls="panel-body">' +
+        '<span class="ph-l"><span class="mk">' + esc(sv.title) + '</span>' +
+        '<span class="mv">' + esc(sv.total) + '<em>' + esc(sv.unit || "P") + '</em></span></span>' +
+        '<span class="ph-r"><span class="ph-sub">' + esc(sv.summary || "") + '</span>' +
+        '<span class="panel-cta"><span class="cta-txt" data-close="' + esc(sv.open_caption || "접기") + '">' + esc(cap) + '</span>' +
+        '<i class="chev" aria-hidden="true"></i></span></span>' +
+      '</button>' +
+      '<div class="panel-body" id="panel-body" role="region" aria-hidden="true" aria-label="' + esc(sv.title) + ' 사이트별 포인트">' +
+        '<div class="panel-inner">' +
+          '<div class="p-cap">' + esc(sv.cap || "사이트별 현재 포인트") + '</div>' + rows +
+          '<div class="p-total"><span>합계</span><b>' + esc(sv.total) + '<em>' + esc(sv.unit || "P") + '</em></b></div>' +
+          (sv.note ? '<div class="p-note">' + esc(sv.note) + '</div>' : "") +
+        '</div>' +
+      '</div></div>';
+  }
+
+  function bindPanel() {
+    var head = byId("panel-head"), body = byId("panel-body");
+    if (!head || !body) { return; }
+    var card = byId("reward-panels");
+    var cta = head.querySelector(".cta-txt");
+    var label = cta ? cta.textContent : "";
+    function setOpen(open) {
+      card.classList.toggle("open", open);
+      head.setAttribute("aria-expanded", open ? "true" : "false");
+      body.setAttribute("aria-hidden", open ? "false" : "true");
+      if (cta) { cta.textContent = open ? (cta.getAttribute("data-close") || "접기") : label; }
+      if (open) {
+        body.style.maxHeight = body.scrollHeight + "px";
+      } else {
+        if (body.style.maxHeight === "none" || body.style.maxHeight === "") {
+          body.style.maxHeight = body.scrollHeight + "px";
+          void body.offsetHeight;
+        }
+        body.style.maxHeight = "0px";
+      }
+    }
+    head.addEventListener("click", function () {
+      setOpen(head.getAttribute("aria-expanded") !== "true");
+    });
+    body.addEventListener("transitionend", function (ev) {
+      if (ev.propertyName !== "max-height") { return; }
+      if (card.classList.contains("open")) { body.style.maxHeight = "none"; }
+    });
+    window.addEventListener("resize", function () {
+      if (card.classList.contains("open")) { body.style.maxHeight = "none"; }
+    });
   }
 
   function viewMemo(d) {
@@ -1316,6 +1453,7 @@
     if (byId("dataErr")) { byId("dataErr").hidden = true; }
     bindCriteria();
     bindTodos();
+    bindPanel();
     updateTabFade();
   }
 
