@@ -82,6 +82,17 @@
         "focus": "blog-drafts"
       },
       {
+        "when": "12/9",
+        "sub": "12:00",
+        "title": "설문 11곳 자동 순회",
+        "desc": "한국갤럽 본조사는 제외하고 링크만 · 현재 10,260P · 오늘 적립분은 오후에 정리",
+        "tag": "예정",
+        "tagcls": "gold",
+        "accent": true,
+        "tab": "rewards",
+        "focus": "reward-panels"
+      },
+      {
         "when": "12/8",
         "sub": "07:39",
         "title": "아침 브리핑 · 종일 이슬비",
@@ -130,7 +141,7 @@
         "sub": "16:00",
         "title": "쿠팡체험단 오픈 (16:00 · 16:30)",
         "desc": "두 번 열려요 · 알림 등록 완료 · 열리면 바로 신청",
-        "tag": "오픈",
+        "tag": "",
         "tagcls": "gold",
         "accent": true,
         "tab": "experience",
