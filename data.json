@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 07:42",
+  "updated_at": "2026-12-10 07:43",
   "hero": {
     "eyebrow": "Workspace",
     "title_html": "12월 10일 목요일, 저녁까지 이슬비<br>체험단 3,297건 · 설문 <mark>13,544P</mark>",
@@ -224,17 +224,6 @@
         "accent": true,
         "tab": "rewards",
         "focus": "reward-panels"
-      },
-      {
-        "when": "12/8",
-        "sub": "16:00",
-        "title": "쿠팡체험단 오픈 (16:00 · 16:30)",
-        "desc": "두 번 열려요 · 알림 등록 완료 · 열리면 바로 신청",
-        "tag": "",
-        "tagcls": "gold",
-        "accent": true,
-        "tab": "experience",
-        "focus": "exp-pending"
       },
       {
         "when": "12/24",
