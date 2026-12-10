@@ -1230,6 +1230,8 @@
 
     out += surveyPanel(r.survey);
 
+    out += giveawayPanel(r.giveaway);
+
     out += '<div class="split" style="grid-template-columns:1fr">' + r.minis.map(function (m) {
       var right = (m.right || []).map(function (line, i) {
         return '<div class="ms" style="' + (i === 0 ? "margin:0;" : "color:#66855F") + '">' + esc(line) + '</div>';
@@ -1290,6 +1292,33 @@
           (sv.note ? '<div class="p-note">' + esc(sv.note) + '</div>' : "") +
         '</div>' +
       '</div></div>';
+  }
+
+  function giveawayPanel(g) {
+    if (!g) { return ""; }
+    var rows = (g.new || []).map(function (r) {
+      return '<div class="row" style="cursor:default">' +
+        '<span class="when" style="flex:0 0 44px">' + esc(r.when) + '</span>' +
+        '<span class="what"><b>' + esc(r.title) + tagHtml(r.tag, r.tagcls) + '</b>' +
+        '<span>' + esc(r.desc) + '</span></span></div>';
+    }).join("");
+    var out = '<div class="card" id="reward-giveaway">' +
+      '<div class="sec-head" style="margin:0 0 2px">' +
+      '<h2 style="font-size:14.5px">' + esc(g.title) + '</h2><span class="hint">' + esc(g.hint) + '</span></div>' +
+      '<div class="stats" style="margin:10px 0 0">' + (g.stats || []).map(statHtml).join("") + '</div>' +
+      (g.note ? '<div class="note" style="margin:12px 0 0"><span class="n-ico">🎯</span><p>' + esc(g.note) + '</p></div>' : "") +
+      (rows ? '<div class="sec-head" style="margin:16px 0 4px">' +
+        '<h2 style="font-size:13px">' + esc(g.new_title) + '</h2>' +
+        '<span class="hint">' + esc(g.new_hint) + '</span></div>' +
+        '<div class="rows">' + rows + '</div>' : "") +
+      '</div>';
+    if ((g.timeline || []).length) {
+      out += '<div class="card"><div class="sec-head" style="margin:0 0 14px">' +
+        '<h2 style="font-size:14.5px">' + esc(g.timeline_title) + '</h2>' +
+        '<span class="hint">' + esc(g.timeline_hint) + '</span></div>' +
+        '<div class="tl">' + g.timeline.map(tlItem).join("") + '</div></div>';
+    }
+    return out;
   }
 
   function bindPanel() {
