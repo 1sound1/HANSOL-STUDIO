@@ -165,14 +165,15 @@
         "focus": "exp-pending"
       },
       {
-        "when": "12/11",
+        "when": "12/9",
         "sub": "11:00",
         "title": "경품 응모 당첨 1차 확인",
-        "desc": "공공기관 경품 41건 · 발표 대기 40건 · 오늘 강원문화재단·하남시·국가유산진흥원·축평원 4건부터",
+        "desc": "무료 경품 19건 · 12/9부터 11:00 확인 루틴 · 응모분 발표 12/11~23",
         "tag": "예정",
         "tagcls": "gold",
         "tab": "rewards",
-        "focus": "reward-panels"
+        "focus": "reward-panels",
+        "accent": false
       },
       {
         "when": "12/9",
